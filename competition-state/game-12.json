@@ -22,11 +22,11 @@
       "fouls": [[], []],
       "readyStates": [true, true],
       "baskets": ["blue", "magenta"],
-      "hasEnded": false,
+      "hasEnded": true,
       "isConfirmed": false,
       "confirmTime": null,
       "roundMaxLength": 60000,
-      "runs": [{"startTime": 1797534286323, "endTime": null}]
+      "runs": [{"startTime": 1797534286323, "endTime": 1797534346369}]
     }
   ],
   "ballPlacement": [
