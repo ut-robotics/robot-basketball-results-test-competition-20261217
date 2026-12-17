@@ -35,7 +35,7 @@
         ],
         "startingBaskets": ["blue", "magenta"],
         "isTieAllowed": true,
-        "hasEnded": false,
+        "hasEnded": true,
         "rounds": [
           {
             "scores": [
@@ -78,18 +78,22 @@
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
             "hasEnded": true,
-            "isConfirmed": false,
-            "confirmTime": null,
+            "isConfirmed": true,
+            "confirmTime": 1797529269903,
             "duration": 60022,
             "timeLimit": 60000,
-            "winnerIndex": -1,
+            "winnerIndex": 1,
             "runs": [{"startTime": 1797529196817, "endTime": 1797529256839}]
           }
         ],
         "status": {
-          "result": "unknown",
-          "indexCounts": {"0": 0, "1": 1, "-1": 0},
-          "completedRoundCount": 1
+          "result": "won",
+          "indexCounts": {"0": 0, "1": 2, "-1": 0},
+          "completedRoundCount": 2,
+          "winner": {"id": "coughing-baby", "name": "Coughing Baby"},
+          "roundWinCount": 2,
+          "roundLossCount": 0,
+          "roundTieCount": 0
         },
         "ballPlacement": [
           [0, 0],
@@ -195,22 +199,22 @@
     "byes": [{"robotID": "munakivi"}],
     "robotScores": [
       {
-        "robot": {"id": "john-robot", "name": "John Robot"},
-        "tieBreakScore": 0,
-        "rank": 1,
-        "score": 0,
-        "gameScores": [{"min": 0, "max": 8, "completedRoundCount": 1}],
-        "totalScore": 0,
-        "finishedGamesCount": 0
-      },
-      {
         "robot": {"id": "coughing-baby", "name": "Coughing Baby"},
         "tieBreakScore": 0,
+        "rank": 1,
+        "score": 10,
+        "gameScores": [10],
+        "totalScore": 10,
+        "finishedGamesCount": 1
+      },
+      {
+        "robot": {"id": "john-robot", "name": "John Robot"},
+        "tieBreakScore": 10,
         "rank": 2,
         "score": 0,
-        "gameScores": [{"min": 2, "max": 10, "completedRoundCount": 1}],
+        "gameScores": [0],
         "totalScore": 0,
-        "finishedGamesCount": 0
+        "finishedGamesCount": 1
       },
       {
         "robot": {"id": "waaagh", "name": "WAAAGH!"},
@@ -270,81 +274,46 @@
     "hasEnded": false
   },
   "activeGame": {
-    "id": 1,
+    "id": 2,
     "robots": [
-      {"id": "john-robot", "name": "John Robot"},
-      {"id": "coughing-baby", "name": "Coughing Baby"}
+      {"id": "waaagh", "name": "WAAAGH!"},
+      {"id": "bender", "name": "Bender"}
     ],
     "startingBaskets": ["blue", "magenta"],
     "isTieAllowed": true,
     "hasEnded": false,
     "rounds": [
       {
-        "scores": [
-          [
-            {"time": 1797529115161, "isValid": true},
-            {"time": 1797529131583, "isValid": true}
-          ],
-          [
-            {"time": 1797529085137, "isValid": true},
-            {"time": 1797529090635, "isValid": true},
-            {"time": 1797529117044, "isValid": true},
-            {"time": 1797529124276, "isValid": true},
-            {"time": 1797529130977, "isValid": true}
-          ]
-        ],
+        "scores": [[], []],
         "fouls": [[], []],
-        "readyStates": [true, true],
+        "readyStates": [false, false],
         "baskets": ["blue", "magenta"],
-        "hasEnded": true,
-        "isConfirmed": true,
-        "confirmTime": 1797529154929,
-        "duration": 60082,
-        "timeLimit": 60000,
-        "winnerIndex": 1,
-        "runs": [{"startTime": 1797529076016, "endTime": 1797529136098}]
-      },
-      {
-        "scores": [
-          [
-            {"time": 1797529225514, "isValid": true},
-            {"time": 1797529241102, "isValid": true}
-          ],
-          [
-            {"time": 1797529214854, "isValid": true},
-            {"time": 1797529230778, "isValid": true},
-            {"time": 1797529238542, "isValid": true}
-          ]
-        ],
-        "fouls": [[], []],
-        "readyStates": [true, true],
-        "baskets": ["magenta", "blue"],
-        "hasEnded": true,
+        "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 60022,
+        "duration": 0,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [{"startTime": 1797529196817, "endTime": 1797529256839}]
+        "runs": []
       }
     ],
     "status": {
       "result": "unknown",
-      "indexCounts": {"0": 0, "1": 1, "-1": 0},
-      "completedRoundCount": 1
+      "indexCounts": {"0": 0, "1": 0, "-1": 0},
+      "completedRoundCount": 0
     },
     "ballPlacement": [
       [0, 0],
-      [-0.66, -0.92],
-      [0.66, 0.92],
-      [2.02, 0.85],
-      [-2.02, -0.85],
-      [-0.53, 0],
-      [0.53, 0],
-      [1.62, -0.05],
-      [-1.62, 0.05],
-      [0.25, -0.42],
-      [-0.25, 0.42]
+      [0.68, 0.16],
+      [-0.68, -0.16],
+      [1.29, -0.05],
+      [-1.29, 0.05],
+      [-0.71, -1.28],
+      [0.71, 1.28],
+      [-0.7, 1.08],
+      [0.7, -1.08],
+      [-1.02, 0.41],
+      [1.02, -0.41]
     ]
   }
 }
