@@ -728,13 +728,13 @@
             "fouls": [[], []],
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
-            "hasEnded": false,
+            "hasEnded": true,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 21891,
+            "duration": 60037,
             "timeLimit": 60000,
             "winnerIndex": -1,
-            "runs": [{"startTime": 1797533012858, "endTime": null}]
+            "runs": [{"startTime": 1797533012858, "endTime": 1797533072895}]
           }
         ],
         "status": {
@@ -948,13 +948,13 @@
         "fouls": [[], []],
         "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
-        "hasEnded": false,
+        "hasEnded": true,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 21891,
+        "duration": 60037,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [{"startTime": 1797533012858, "endTime": null}]
+        "runs": [{"startTime": 1797533012858, "endTime": 1797533072895}]
       }
     ],
     "status": {
