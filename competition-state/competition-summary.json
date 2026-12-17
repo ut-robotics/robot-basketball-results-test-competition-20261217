@@ -682,16 +682,16 @@
             ],
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
-            "hasEnded": false,
+            "hasEnded": true,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 17866,
+            "duration": 60055,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [
               {"startTime": 1797532613426, "endTime": 1797532618034},
               {"startTime": 1797532652386, "endTime": 1797532665642},
-              {"startTime": 1797532694994, "endTime": null}
+              {"startTime": 1797532694994, "endTime": 1797532737185}
             ]
           }
         ],
@@ -860,16 +860,16 @@
         ],
         "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
-        "hasEnded": false,
+        "hasEnded": true,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 17867,
+        "duration": 60055,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [
           {"startTime": 1797532613426, "endTime": 1797532618034},
           {"startTime": 1797532652386, "endTime": 1797532665642},
-          {"startTime": 1797532694994, "endTime": null}
+          {"startTime": 1797532694994, "endTime": 1797532737185}
         ]
       }
     ],
