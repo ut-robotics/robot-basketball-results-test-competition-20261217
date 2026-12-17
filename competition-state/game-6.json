@@ -33,9 +33,13 @@
       "scores": [
         [
           {"time": 1797531538572, "isValid": true},
-          {"time": 1797531551514, "isValid": true}
+          {"time": 1797531551514, "isValid": true},
+          {"time": 1797531565362, "isValid": true}
         ],
-        [{"time": 1797531549641, "isValid": true}]
+        [
+          {"time": 1797531549641, "isValid": true},
+          {"time": 1797531566828, "isValid": true}
+        ]
       ],
       "fouls": [[], []],
       "readyStates": [true, true],
