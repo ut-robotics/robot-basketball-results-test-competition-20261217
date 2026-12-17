@@ -487,85 +487,46 @@
     "hasEnded": false
   },
   "activeGame": {
-    "id": 3,
+    "id": 4,
     "robots": [
-      {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
-      {"id": "rim-reaper", "name": "Rim Reaper"}
+      {"id": "waaagh", "name": "WAAAGH!"},
+      {"id": "munakivi", "name": "Munakivi"}
     ],
     "startingBaskets": ["magenta", "blue"],
     "isTieAllowed": true,
-    "hasEnded": true,
+    "hasEnded": false,
     "rounds": [
       {
         "scores": [[], []],
         "fouls": [[], []],
-        "readyStates": [true, true],
+        "readyStates": [false, false],
         "baskets": ["magenta", "blue"],
-        "hasEnded": true,
-        "isConfirmed": true,
-        "confirmTime": 1797529708033,
-        "duration": 60001,
+        "hasEnded": false,
+        "isConfirmed": false,
+        "confirmTime": null,
+        "duration": 0,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [{"startTime": 1797529634265, "endTime": 1797529694266}]
-      },
-      {
-        "scores": [[], []],
-        "fouls": [[], []],
-        "readyStates": [true, true],
-        "baskets": ["blue", "magenta"],
-        "hasEnded": true,
-        "isConfirmed": true,
-        "confirmTime": 1797529846763,
-        "duration": 60010,
-        "timeLimit": 60000,
-        "winnerIndex": -1,
-        "runs": [{"startTime": 1797529774056, "endTime": 1797529834066}]
-      },
-      {
-        "scores": [
-          [],
-          [
-            {"time": 1797529963219, "isValid": true},
-            {"time": 1797530022425, "isValid": true}
-          ]
-        ],
-        "fouls": [[{"time": 1797529987783, "isValid": true}], []],
-        "readyStates": [true, true],
-        "baskets": ["magenta", "blue"],
-        "hasEnded": true,
-        "isConfirmed": true,
-        "confirmTime": 1797530046267,
-        "duration": 60052,
-        "timeLimit": 60000,
-        "winnerIndex": 1,
-        "runs": [
-          {"startTime": 1797529948017, "endTime": 1797529982929},
-          {"startTime": 1797530005097, "endTime": 1797530030237}
-        ]
+        "runs": []
       }
     ],
     "status": {
-      "result": "won",
-      "indexCounts": {"0": 0, "1": 1, "-1": 2},
-      "completedRoundCount": 3,
-      "winner": {"id": "rim-reaper", "name": "Rim Reaper"},
-      "roundWinCount": 1,
-      "roundLossCount": 0,
-      "roundTieCount": 2
+      "result": "unknown",
+      "indexCounts": {"0": 0, "1": 0, "-1": 0},
+      "completedRoundCount": 0
     },
     "ballPlacement": [
       [0, 0],
-      [2.06, -1.26],
-      [-2.06, 1.26],
-      [2, 0.95],
-      [-2, -0.95],
-      [1.29, 1.26],
-      [-1.29, -1.26],
-      [-0.02, 0.56],
-      [0.02, -0.56],
-      [0.52, -1.09],
-      [-0.52, 1.09]
+      [-0.8, 0.61],
+      [0.8, -0.61],
+      [-0.62, 1.15],
+      [0.62, -1.15],
+      [-0.29, 0.52],
+      [0.29, -0.52],
+      [-0.78, -0.4],
+      [0.78, 0.4],
+      [0.28, 0.88],
+      [-0.28, -0.88]
     ]
   }
 }
