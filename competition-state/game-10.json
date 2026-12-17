@@ -36,7 +36,13 @@
       ]
     },
     {
-      "scores": [[], [{"time": 1797533608857, "isValid": true}]],
+      "scores": [
+        [],
+        [
+          {"time": 1797533608857, "isValid": true},
+          {"time": 1797533628773, "isValid": true}
+        ]
+      ],
       "fouls": [[], []],
       "readyStates": [true, true],
       "baskets": ["blue", "magenta"],
