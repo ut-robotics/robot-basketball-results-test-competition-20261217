@@ -301,22 +301,35 @@
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
             "hasEnded": true,
-            "isConfirmed": false,
-            "confirmTime": null,
+            "isConfirmed": true,
+            "confirmTime": 1797530362775,
             "duration": 60087,
             "timeLimit": 60000,
-            "winnerIndex": -1,
+            "winnerIndex": 0,
             "runs": [
               {"startTime": 1797530219409, "endTime": 1797530245321},
               {"startTime": 1797530287169, "endTime": 1797530295288},
               {"startTime": 1797530320529, "endTime": 1797530346585}
             ]
+          },
+          {
+            "scores": [[], []],
+            "fouls": [[], []],
+            "readyStates": [false, false],
+            "baskets": ["blue", "magenta"],
+            "hasEnded": false,
+            "isConfirmed": false,
+            "confirmTime": null,
+            "duration": 0,
+            "timeLimit": 60000,
+            "winnerIndex": -1,
+            "runs": []
           }
         ],
         "status": {
           "result": "unknown",
-          "indexCounts": {"0": 0, "1": 0, "-1": 0},
-          "completedRoundCount": 0
+          "indexCounts": {"0": 1, "1": 0, "-1": 0},
+          "completedRoundCount": 1
         },
         "ballPlacement": [
           [0, 0],
@@ -471,7 +484,7 @@
         "tieBreakScore": 10,
         "rank": 6,
         "score": 0,
-        "gameScores": [0, {"min": 0, "max": 10, "completedRoundCount": 0}],
+        "gameScores": [0, {"min": 2, "max": 10, "completedRoundCount": 1}],
         "totalScore": 0,
         "finishedGamesCount": 1
       },
@@ -480,7 +493,7 @@
         "tieBreakScore": 0,
         "rank": 7,
         "score": 0,
-        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "gameScores": [{"min": 0, "max": 8, "completedRoundCount": 1}],
         "totalScore": 0,
         "finishedGamesCount": 0
       }
@@ -518,22 +531,35 @@
         "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
         "hasEnded": true,
-        "isConfirmed": false,
-        "confirmTime": null,
+        "isConfirmed": true,
+        "confirmTime": 1797530362775,
         "duration": 60087,
         "timeLimit": 60000,
-        "winnerIndex": -1,
+        "winnerIndex": 0,
         "runs": [
           {"startTime": 1797530219409, "endTime": 1797530245321},
           {"startTime": 1797530287169, "endTime": 1797530295288},
           {"startTime": 1797530320529, "endTime": 1797530346585}
         ]
+      },
+      {
+        "scores": [[], []],
+        "fouls": [[], []],
+        "readyStates": [false, false],
+        "baskets": ["blue", "magenta"],
+        "hasEnded": false,
+        "isConfirmed": false,
+        "confirmTime": null,
+        "duration": 0,
+        "timeLimit": 60000,
+        "winnerIndex": -1,
+        "runs": []
       }
     ],
     "status": {
       "result": "unknown",
-      "indexCounts": {"0": 0, "1": 0, "-1": 0},
-      "completedRoundCount": 0
+      "indexCounts": {"0": 1, "1": 0, "-1": 0},
+      "completedRoundCount": 1
     },
     "ballPlacement": [
       [0, 0],
