@@ -571,7 +571,7 @@
         "hasEnded": false,
         "rounds": [
           {
-            "scores": [[], []],
+            "scores": [[{"time": 1797532054220, "isValid": true}], []],
             "fouls": [
               [],
               [
@@ -584,7 +584,7 @@
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 22650,
+            "duration": 41434,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [
@@ -793,7 +793,7 @@
     "hasEnded": false,
     "rounds": [
       {
-        "scores": [[], []],
+        "scores": [[{"time": 1797532054220, "isValid": true}], []],
         "fouls": [
           [],
           [
@@ -806,7 +806,7 @@
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 22650,
+        "duration": 41434,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [

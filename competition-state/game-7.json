@@ -9,7 +9,7 @@
   "hasEnded": false,
   "rounds": [
     {
-      "scores": [[], []],
+      "scores": [[{"time": 1797532054220, "isValid": true}], []],
       "fouls": [
         [],
         [
