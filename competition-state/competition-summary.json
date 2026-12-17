@@ -938,17 +938,20 @@
         "hasEnded": false,
         "rounds": [
           {
-            "scores": [[], []],
-            "fouls": [[], []],
+            "scores": [[{"time": 1797533797337, "isValid": true}], []],
+            "fouls": [[], [{"time": 1797533801957, "isValid": true}]],
             "readyStates": [true, true],
             "baskets": ["blue", "magenta"],
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 2,
+            "duration": 11057,
             "timeLimit": 60000,
             "winnerIndex": -1,
-            "runs": [{"startTime": 1797533783835, "endTime": null}]
+            "runs": [
+              {"startTime": 1797533783835, "endTime": 1797533794890},
+              {"startTime": 1797533808627, "endTime": null}
+            ]
           }
         ],
         "status": {
@@ -1112,17 +1115,20 @@
     "hasEnded": false,
     "rounds": [
       {
-        "scores": [[], []],
-        "fouls": [[], []],
+        "scores": [[{"time": 1797533797337, "isValid": true}], []],
+        "fouls": [[], [{"time": 1797533801957, "isValid": true}]],
         "readyStates": [true, true],
         "baskets": ["blue", "magenta"],
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 3,
+        "duration": 11057,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [{"startTime": 1797533783835, "endTime": null}]
+        "runs": [
+          {"startTime": 1797533783835, "endTime": 1797533794890},
+          {"startTime": 1797533808627, "endTime": null}
+        ]
       }
     ],
     "status": {
