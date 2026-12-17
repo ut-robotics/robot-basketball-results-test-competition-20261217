@@ -25,7 +25,8 @@
       "roundMaxLength": 60000,
       "runs": [
         {"startTime": 1797530219409, "endTime": 1797530245321},
-        {"startTime": 1797530287169, "endTime": 1797530295288}
+        {"startTime": 1797530287169, "endTime": 1797530295288},
+        {"startTime": 1797530320529, "endTime": null}
       ]
     }
   ],
