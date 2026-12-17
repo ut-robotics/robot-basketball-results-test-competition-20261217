@@ -6,7 +6,7 @@
   ],
   "startingBaskets": ["magenta", "blue"],
   "isTieAllowed": true,
-  "hasEnded": false,
+  "hasEnded": true,
   "rounds": [
     {
       "scores": [[{"time": 1797530244982, "isValid": true}], []],
@@ -59,8 +59,8 @@
       "readyStates": [true, true],
       "baskets": ["magenta", "blue"],
       "hasEnded": true,
-      "isConfirmed": false,
-      "confirmTime": null,
+      "isConfirmed": true,
+      "confirmTime": 1797530709257,
       "roundMaxLength": 60000,
       "runs": [{"startTime": 1797530634825, "endTime": 1797530694910}]
     }
