@@ -1,0 +1,36 @@
+{
+  "id": 12,
+  "robots": [
+    {"id": "bender", "name": "Bender"},
+    {"id": "rim-reaper", "name": "Rim Reaper"}
+  ],
+  "startingBaskets": ["blue", "magenta"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["blue", "magenta"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [1.03, -0.92],
+    [-1.03, 0.92],
+    [1.24, -1.3],
+    [-1.24, 1.3],
+    [-1.93, 0.94],
+    [1.93, -0.94],
+    [1.54, 1.13],
+    [-1.54, -1.13],
+    [-1.66, 1.15],
+    [1.66, -1.15]
+  ]
+}

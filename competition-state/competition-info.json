@@ -26,20 +26,21 @@
       {"id": "rim-reaper", "name": "Rim Reaper"}
     ],
     "roundCount": 4,
-    "gameIDs": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "gameIDs": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
     "byes": [
       {"robotID": "munakivi"},
       {"robotID": "bender"},
-      {"robotID": "john-robot"}
+      {"robotID": "john-robot"},
+      {"robotID": "coughing-baby"}
     ],
     "robotStartingBaskets": {
-      "john-robot": ["blue", "magenta"],
+      "john-robot": ["blue", "magenta", "magenta"],
       "coughing-baby": ["magenta", "blue", "magenta"],
-      "waaagh": ["blue", "magenta", "magenta"],
-      "bender": ["magenta", "blue"],
-      "ulakas-kaunitar": ["magenta", "blue", "blue"],
-      "munakivi": ["blue", "magenta"],
-      "rim-reaper": ["blue", "magenta", "blue"]
+      "waaagh": ["blue", "magenta", "magenta", "blue"],
+      "bender": ["magenta", "blue", "blue"],
+      "ulakas-kaunitar": ["magenta", "blue", "blue", "magenta"],
+      "munakivi": ["blue", "magenta", "blue"],
+      "rim-reaper": ["blue", "magenta", "blue", "magenta"]
     },
     "hasEnded": false
   }

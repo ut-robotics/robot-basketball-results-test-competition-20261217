@@ -1,0 +1,36 @@
+{
+  "id": 11,
+  "robots": [
+    {"id": "munakivi", "name": "Munakivi"},
+    {"id": "john-robot", "name": "John Robot"}
+  ],
+  "startingBaskets": ["blue", "magenta"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["blue", "magenta"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [1.15, 1.14],
+    [-1.15, -1.14],
+    [1.23, 0.16],
+    [-1.23, -0.16],
+    [-1.26, 0.67],
+    [1.26, -0.67],
+    [1.13, 0.83],
+    [-1.13, -0.83],
+    [-2.16, -0.55],
+    [2.16, 0.55]
+  ]
+}

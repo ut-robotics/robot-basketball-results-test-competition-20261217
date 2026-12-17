@@ -1,0 +1,36 @@
+{
+  "id": 10,
+  "robots": [
+    {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+    {"id": "waaagh", "name": "WAAAGH!"}
+  ],
+  "startingBaskets": ["magenta", "blue"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["magenta", "blue"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [0.22, 0.9],
+    [-0.22, -0.9],
+    [0.58, -0.27],
+    [-0.58, 0.27],
+    [0.83, 0.04],
+    [-0.83, -0.04],
+    [-0.74, 1.07],
+    [0.74, -1.07],
+    [1.27, 1.19],
+    [-1.27, -1.19]
+  ]
+}
