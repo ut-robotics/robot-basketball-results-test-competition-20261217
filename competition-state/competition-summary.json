@@ -149,17 +149,29 @@
             "runs": [{"startTime": 1797529381624, "endTime": 1797529423145}]
           },
           {
-            "scores": [[], []],
+            "scores": [
+              [],
+              [
+                {"time": 1797529502444, "isValid": true},
+                {"time": 1797529505445, "isValid": true},
+                {"time": 1797529509052, "isValid": true},
+                {"time": 1797529516722, "isValid": true},
+                {"time": 1797529520997, "isValid": true},
+                {"time": 1797529526133, "isValid": true},
+                {"time": 1797529531356, "isValid": true},
+                {"time": 1797529536432, "isValid": true}
+              ]
+            ],
             "fouls": [[], []],
-            "readyStates": [false, false],
+            "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
-            "hasEnded": false,
+            "hasEnded": true,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 0,
+            "duration": 43912,
             "timeLimit": 60000,
             "winnerIndex": -1,
-            "runs": []
+            "runs": [{"startTime": 1797529495256, "endTime": 1797529539168}]
           }
         ],
         "status": {
@@ -342,17 +354,29 @@
         "runs": [{"startTime": 1797529381624, "endTime": 1797529423145}]
       },
       {
-        "scores": [[], []],
+        "scores": [
+          [],
+          [
+            {"time": 1797529502444, "isValid": true},
+            {"time": 1797529505445, "isValid": true},
+            {"time": 1797529509052, "isValid": true},
+            {"time": 1797529516722, "isValid": true},
+            {"time": 1797529520997, "isValid": true},
+            {"time": 1797529526133, "isValid": true},
+            {"time": 1797529531356, "isValid": true},
+            {"time": 1797529536432, "isValid": true}
+          ]
+        ],
         "fouls": [[], []],
-        "readyStates": [false, false],
+        "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
-        "hasEnded": false,
+        "hasEnded": true,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 0,
+        "duration": 43912,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": []
+        "runs": [{"startTime": 1797529495256, "endTime": 1797529539168}]
       }
     ],
     "status": {
