@@ -54,7 +54,8 @@
       "scores": [
         [
           {"time": 1797534132509, "isValid": true},
-          {"time": 1797534138062, "isValid": true}
+          {"time": 1797534138062, "isValid": true},
+          {"time": 1797534188940, "isValid": true}
         ],
         []
       ],
