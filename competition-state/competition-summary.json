@@ -1064,17 +1064,28 @@
             "runs": [{"startTime": 1797534286323, "endTime": 1797534346369}]
           },
           {
-            "scores": [[], []],
+            "scores": [
+              [
+                {"time": 1797534414920, "isValid": true},
+                {"time": 1797534418216, "isValid": true},
+                {"time": 1797534422684, "isValid": true},
+                {"time": 1797534431428, "isValid": true},
+                {"time": 1797534436968, "isValid": true},
+                {"time": 1797534440935, "isValid": true},
+                {"time": 1797534448444, "isValid": true}
+              ],
+              []
+            ],
             "fouls": [[], []],
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 0,
+            "duration": 40420,
             "timeLimit": 60000,
             "winnerIndex": -1,
-            "runs": []
+            "runs": [{"startTime": 1797534408027, "endTime": null}]
           }
         ],
         "status": {
@@ -1212,17 +1223,28 @@
         "runs": [{"startTime": 1797534286323, "endTime": 1797534346369}]
       },
       {
-        "scores": [[], []],
+        "scores": [
+          [
+            {"time": 1797534414920, "isValid": true},
+            {"time": 1797534418216, "isValid": true},
+            {"time": 1797534422684, "isValid": true},
+            {"time": 1797534431428, "isValid": true},
+            {"time": 1797534436968, "isValid": true},
+            {"time": 1797534440935, "isValid": true},
+            {"time": 1797534448444, "isValid": true}
+          ],
+          []
+        ],
         "fouls": [[], []],
         "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 0,
+        "duration": 40421,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": []
+        "runs": [{"startTime": 1797534408027, "endTime": null}]
       }
     ],
     "status": {
