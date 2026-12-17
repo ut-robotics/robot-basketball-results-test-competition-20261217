@@ -1,6 +1,14 @@
 {
   "id": "robot-basketball-competition-20261217",
   "name": "Robot Basketball Competition 2026-12-17",
-  "robots": [],
+  "robots": [
+    {"id": "bender", "name": "Bender"},
+    {"id": "coughing-baby", "name": "Coughing Baby"},
+    {"id": "john-robot", "name": "John Robot"},
+    {"id": "munakivi", "name": "Munakivi"},
+    {"id": "rim-reaper", "name": "Rim Reaper"},
+    {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+    {"id": "waaagh", "name": "WAAAGH!"}
+  ],
   "tournament": null
 }
