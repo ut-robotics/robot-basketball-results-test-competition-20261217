@@ -10,7 +10,13 @@
   "rounds": [
     {
       "scores": [[], []],
-      "fouls": [[], [{"time": 1797531954134, "isValid": true}]],
+      "fouls": [
+        [],
+        [
+          {"time": 1797531954134, "isValid": true},
+          {"time": 1797532016921, "isValid": true}
+        ]
+      ],
       "readyStates": [true, true],
       "baskets": ["blue", "magenta"],
       "hasEnded": false,
@@ -19,7 +25,8 @@
       "roundMaxLength": 60000,
       "runs": [
         {"startTime": 1797531936178, "endTime": 1797531949754},
-        {"startTime": 1797531984122, "endTime": 1797531987730}
+        {"startTime": 1797531984122, "endTime": 1797531987730},
+        {"startTime": 1797532006994, "endTime": 1797532012457}
       ]
     }
   ],
