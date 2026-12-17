@@ -1,0 +1,36 @@
+{
+  "id": 8,
+  "robots": [
+    {"id": "coughing-baby", "name": "Coughing Baby"},
+    {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"}
+  ],
+  "startingBaskets": ["magenta", "blue"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["magenta", "blue"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [-1.28, -1.12],
+    [1.28, 1.12],
+    [1.47, -1.12],
+    [-1.47, 1.12],
+    [1.67, -0.12],
+    [-1.67, 0.12],
+    [-0.95, 0.62],
+    [0.95, -0.62],
+    [2.05, -1.08],
+    [-2.05, 1.08]
+  ]
+}
