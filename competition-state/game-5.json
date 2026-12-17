@@ -1,0 +1,36 @@
+{
+  "id": 5,
+  "robots": [
+    {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+    {"id": "john-robot", "name": "John Robot"}
+  ],
+  "startingBaskets": ["blue", "magenta"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["blue", "magenta"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [0.49, 1.08],
+    [-0.49, -1.08],
+    [-2.02, 0.37],
+    [2.02, -0.37],
+    [0.74, -0.22],
+    [-0.74, 0.22],
+    [1.95, -0.95],
+    [-1.95, 0.95],
+    [1.19, -0.3],
+    [-1.19, 0.3]
+  ]
+}

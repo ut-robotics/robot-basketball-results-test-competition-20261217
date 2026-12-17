@@ -1,0 +1,36 @@
+{
+  "id": 4,
+  "robots": [
+    {"id": "waaagh", "name": "WAAAGH!"},
+    {"id": "munakivi", "name": "Munakivi"}
+  ],
+  "startingBaskets": ["magenta", "blue"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["magenta", "blue"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [-0.8, 0.61],
+    [0.8, -0.61],
+    [-0.62, 1.15],
+    [0.62, -1.15],
+    [-0.29, 0.52],
+    [0.29, -0.52],
+    [-0.78, -0.4],
+    [0.78, 0.4],
+    [0.28, 0.88],
+    [-0.28, -0.88]
+  ]
+}
