@@ -938,9 +938,18 @@
         "hasEnded": false,
         "rounds": [
           {
-            "scores": [[{"time": 1797533797337, "isValid": true}], []],
+            "scores": [
+              [
+                {"time": 1797533797337, "isValid": true},
+                {"time": 1797533863155, "isValid": true}
+              ],
+              []
+            ],
             "fouls": [
-              [{"time": 1797533826144, "isValid": true}],
+              [
+                {"time": 1797533826144, "isValid": true},
+                {"time": 1797533869510, "isValid": true}
+              ],
               [{"time": 1797533801957, "isValid": true}]
             ],
             "readyStates": [true, true],
@@ -948,13 +957,13 @@
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 25184,
+            "duration": 46286,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [
               {"startTime": 1797533783835, "endTime": 1797533794890},
               {"startTime": 1797533808627, "endTime": 1797533822754},
-              {"startTime": 1797533843427, "endTime": null}
+              {"startTime": 1797533843427, "endTime": 1797533864531}
             ]
           }
         ],
@@ -1119,9 +1128,18 @@
     "hasEnded": false,
     "rounds": [
       {
-        "scores": [[{"time": 1797533797337, "isValid": true}], []],
+        "scores": [
+          [
+            {"time": 1797533797337, "isValid": true},
+            {"time": 1797533863155, "isValid": true}
+          ],
+          []
+        ],
         "fouls": [
-          [{"time": 1797533826144, "isValid": true}],
+          [
+            {"time": 1797533826144, "isValid": true},
+            {"time": 1797533869510, "isValid": true}
+          ],
           [{"time": 1797533801957, "isValid": true}]
         ],
         "readyStates": [true, true],
@@ -1129,13 +1147,13 @@
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 25185,
+        "duration": 46286,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [
           {"startTime": 1797533783835, "endTime": 1797533794890},
           {"startTime": 1797533808627, "endTime": 1797533822754},
-          {"startTime": 1797533843427, "endTime": null}
+          {"startTime": 1797533843427, "endTime": 1797533864531}
         ]
       }
     ],
