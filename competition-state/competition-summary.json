@@ -521,7 +521,8 @@
                 {"time": 1797531670773, "isValid": true},
                 {"time": 1797531680019, "isValid": true},
                 {"time": 1797531719407, "isValid": true},
-                {"time": 1797531726999, "isValid": true}
+                {"time": 1797531726999, "isValid": true},
+                {"time": 1797531738069, "isValid": true}
               ],
               [{"time": 1797531723119, "isValid": true}]
             ],
@@ -531,7 +532,7 @@
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 38670,
+            "duration": 49740,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [
@@ -700,7 +701,8 @@
             {"time": 1797531670773, "isValid": true},
             {"time": 1797531680019, "isValid": true},
             {"time": 1797531719407, "isValid": true},
-            {"time": 1797531726999, "isValid": true}
+            {"time": 1797531726999, "isValid": true},
+            {"time": 1797531738069, "isValid": true}
           ],
           [{"time": 1797531723119, "isValid": true}]
         ],
@@ -710,7 +712,7 @@
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 38670,
+        "duration": 49740,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [
