@@ -9,7 +9,7 @@
   "hasEnded": false,
   "rounds": [
     {
-      "scores": [[], []],
+      "scores": [[], [{"time": 1797531406658, "isValid": true}]],
       "fouls": [
         [
           {"time": 1797531349466, "isValid": true},
@@ -25,7 +25,8 @@
       "roundMaxLength": 60000,
       "runs": [
         {"startTime": 1797531324937, "endTime": 1797531333666},
-        {"startTime": 1797531357275, "endTime": 1797531359865}
+        {"startTime": 1797531357275, "endTime": 1797531359865},
+        {"startTime": 1797531399057, "endTime": null}
       ]
     }
   ],
