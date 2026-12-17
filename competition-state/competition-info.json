@@ -10,5 +10,33 @@
     {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
     {"id": "waaagh", "name": "WAAAGH!"}
   ],
-  "tournament": null
+  "tournament": {
+    "swissEnabled": true,
+    "numberOfSwissRounds": 4,
+    "doubleEliminationEnabled": false
+  },
+  "swissSystemTournament": {
+    "robots": [
+      {"id": "john-robot", "name": "John Robot"},
+      {"id": "coughing-baby", "name": "Coughing Baby"},
+      {"id": "waaagh", "name": "WAAAGH!"},
+      {"id": "bender", "name": "Bender"},
+      {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+      {"id": "munakivi", "name": "Munakivi"},
+      {"id": "rim-reaper", "name": "Rim Reaper"}
+    ],
+    "roundCount": 4,
+    "gameIDs": [1, 2, 3],
+    "byes": [{"robotID": "munakivi"}],
+    "robotStartingBaskets": {
+      "john-robot": ["blue"],
+      "coughing-baby": ["magenta"],
+      "waaagh": ["blue"],
+      "bender": ["magenta"],
+      "ulakas-kaunitar": ["magenta"],
+      "munakivi": [],
+      "rim-reaper": ["blue"]
+    },
+    "hasEnded": false
+  }
 }

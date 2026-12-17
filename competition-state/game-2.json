@@ -1,0 +1,36 @@
+{
+  "id": 2,
+  "robots": [
+    {"id": "waaagh", "name": "WAAAGH!"},
+    {"id": "bender", "name": "Bender"}
+  ],
+  "startingBaskets": ["blue", "magenta"],
+  "isTieAllowed": true,
+  "hasEnded": false,
+  "rounds": [
+    {
+      "scores": [[], []],
+      "fouls": [[], []],
+      "readyStates": [false, false],
+      "baskets": ["blue", "magenta"],
+      "hasEnded": false,
+      "isConfirmed": false,
+      "confirmTime": null,
+      "roundMaxLength": 60000,
+      "runs": []
+    }
+  ],
+  "ballPlacement": [
+    [0, 0],
+    [0.68, 0.16],
+    [-0.68, -0.16],
+    [1.29, -0.05],
+    [-1.29, 0.05],
+    [-0.71, -1.28],
+    [0.71, 1.28],
+    [-0.7, 1.08],
+    [0.7, -1.08],
+    [-1.02, 0.41],
+    [1.02, -0.41]
+  ]
+}

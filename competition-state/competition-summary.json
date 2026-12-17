@@ -10,5 +10,228 @@
     {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
     {"id": "waaagh", "name": "WAAAGH!"}
   ],
-  "tournament": null
+  "tournament": {
+    "swissEnabled": true,
+    "numberOfSwissRounds": 4,
+    "doubleEliminationEnabled": false
+  },
+  "swissSystemTournament": {
+    "robots": [
+      {"id": "john-robot", "name": "John Robot"},
+      {"id": "coughing-baby", "name": "Coughing Baby"},
+      {"id": "waaagh", "name": "WAAAGH!"},
+      {"id": "bender", "name": "Bender"},
+      {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+      {"id": "munakivi", "name": "Munakivi"},
+      {"id": "rim-reaper", "name": "Rim Reaper"}
+    ],
+    "roundCount": 4,
+    "games": [
+      {
+        "id": 1,
+        "robots": [
+          {"id": "john-robot", "name": "John Robot"},
+          {"id": "coughing-baby", "name": "Coughing Baby"}
+        ],
+        "startingBaskets": ["blue", "magenta"],
+        "isTieAllowed": true,
+        "hasEnded": false,
+        "rounds": [
+          {
+            "scores": [[], []],
+            "fouls": [[], []],
+            "readyStates": [false, false],
+            "baskets": ["blue", "magenta"],
+            "hasEnded": false,
+            "isConfirmed": false,
+            "confirmTime": null,
+            "duration": 0,
+            "timeLimit": 60000,
+            "winnerIndex": -1,
+            "runs": []
+          }
+        ],
+        "status": {
+          "result": "unknown",
+          "indexCounts": {"0": 0, "1": 0, "-1": 0},
+          "completedRoundCount": 0
+        },
+        "ballPlacement": [
+          [0, 0],
+          [-0.66, -0.92],
+          [0.66, 0.92],
+          [2.02, 0.85],
+          [-2.02, -0.85],
+          [-0.53, 0],
+          [0.53, 0],
+          [1.62, -0.05],
+          [-1.62, 0.05],
+          [0.25, -0.42],
+          [-0.25, 0.42]
+        ]
+      },
+      {
+        "id": 2,
+        "robots": [
+          {"id": "waaagh", "name": "WAAAGH!"},
+          {"id": "bender", "name": "Bender"}
+        ],
+        "startingBaskets": ["blue", "magenta"],
+        "isTieAllowed": true,
+        "hasEnded": false,
+        "rounds": [
+          {
+            "scores": [[], []],
+            "fouls": [[], []],
+            "readyStates": [false, false],
+            "baskets": ["blue", "magenta"],
+            "hasEnded": false,
+            "isConfirmed": false,
+            "confirmTime": null,
+            "duration": 0,
+            "timeLimit": 60000,
+            "winnerIndex": -1,
+            "runs": []
+          }
+        ],
+        "status": {
+          "result": "unknown",
+          "indexCounts": {"0": 0, "1": 0, "-1": 0},
+          "completedRoundCount": 0
+        },
+        "ballPlacement": [
+          [0, 0],
+          [0.68, 0.16],
+          [-0.68, -0.16],
+          [1.29, -0.05],
+          [-1.29, 0.05],
+          [-0.71, -1.28],
+          [0.71, 1.28],
+          [-0.7, 1.08],
+          [0.7, -1.08],
+          [-1.02, 0.41],
+          [1.02, -0.41]
+        ]
+      },
+      {
+        "id": 3,
+        "robots": [
+          {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+          {"id": "rim-reaper", "name": "Rim Reaper"}
+        ],
+        "startingBaskets": ["magenta", "blue"],
+        "isTieAllowed": true,
+        "hasEnded": false,
+        "rounds": [
+          {
+            "scores": [[], []],
+            "fouls": [[], []],
+            "readyStates": [false, false],
+            "baskets": ["magenta", "blue"],
+            "hasEnded": false,
+            "isConfirmed": false,
+            "confirmTime": null,
+            "duration": 0,
+            "timeLimit": 60000,
+            "winnerIndex": -1,
+            "runs": []
+          }
+        ],
+        "status": {
+          "result": "unknown",
+          "indexCounts": {"0": 0, "1": 0, "-1": 0},
+          "completedRoundCount": 0
+        },
+        "ballPlacement": [
+          [0, 0],
+          [2.06, -1.26],
+          [-2.06, 1.26],
+          [2, 0.95],
+          [-2, -0.95],
+          [1.29, 1.26],
+          [-1.29, -1.26],
+          [-0.02, 0.56],
+          [0.02, -0.56],
+          [0.52, -1.09],
+          [-0.52, 1.09]
+        ]
+      }
+    ],
+    "byes": [{"robotID": "munakivi"}],
+    "robotScores": [
+      {
+        "robot": {"id": "john-robot", "name": "John Robot"},
+        "tieBreakScore": 0,
+        "rank": 1,
+        "score": 0,
+        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      },
+      {
+        "robot": {"id": "coughing-baby", "name": "Coughing Baby"},
+        "tieBreakScore": 0,
+        "rank": 2,
+        "score": 0,
+        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      },
+      {
+        "robot": {"id": "waaagh", "name": "WAAAGH!"},
+        "tieBreakScore": 0,
+        "rank": 3,
+        "score": 0,
+        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      },
+      {
+        "robot": {"id": "bender", "name": "Bender"},
+        "tieBreakScore": 0,
+        "rank": 4,
+        "score": 0,
+        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      },
+      {
+        "robot": {"id": "ulakas-kaunitar", "name": "Ulakas Kaunitar"},
+        "tieBreakScore": 0,
+        "rank": 5,
+        "score": 0,
+        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      },
+      {
+        "robot": {"id": "munakivi", "name": "Munakivi"},
+        "tieBreakScore": 0,
+        "rank": 6,
+        "score": 0,
+        "gameScores": [],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      },
+      {
+        "robot": {"id": "rim-reaper", "name": "Rim Reaper"},
+        "tieBreakScore": 0,
+        "rank": 7,
+        "score": 0,
+        "gameScores": [{"min": 0, "max": 10, "completedRoundCount": 0}],
+        "totalScore": 0,
+        "finishedGamesCount": 0
+      }
+    ],
+    "robotStartingBaskets": {
+      "john-robot": ["blue"],
+      "coughing-baby": ["magenta"],
+      "waaagh": ["blue"],
+      "bender": ["magenta"],
+      "ulakas-kaunitar": ["magenta"],
+      "munakivi": [],
+      "rim-reaper": ["blue"]
+    },
+    "hasEnded": false
+  }
 }
