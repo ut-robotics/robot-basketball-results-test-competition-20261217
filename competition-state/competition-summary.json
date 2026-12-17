@@ -997,10 +997,13 @@
             "hasEnded": false,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 28752,
+            "duration": 28755,
             "timeLimit": 60000,
             "winnerIndex": -1,
-            "runs": [{"startTime": 1797534115819, "endTime": 1797534144571}]
+            "runs": [
+              {"startTime": 1797534115819, "endTime": 1797534144571},
+              {"startTime": 1797534172467, "endTime": null}
+            ]
           }
         ],
         "status": {
@@ -1223,10 +1226,13 @@
         "hasEnded": false,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 28752,
+        "duration": 28755,
         "timeLimit": 60000,
         "winnerIndex": -1,
-        "runs": [{"startTime": 1797534115819, "endTime": 1797534144571}]
+        "runs": [
+          {"startTime": 1797534115819, "endTime": 1797534144571},
+          {"startTime": 1797534172467, "endTime": null}
+        ]
       }
     ],
     "status": {
