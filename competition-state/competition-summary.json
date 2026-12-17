@@ -234,19 +234,25 @@
             "runs": [{"startTime": 1797529774056, "endTime": 1797529834066}]
           },
           {
-            "scores": [[], [{"time": 1797529963219, "isValid": true}]],
+            "scores": [
+              [],
+              [
+                {"time": 1797529963219, "isValid": true},
+                {"time": 1797530022425, "isValid": true}
+              ]
+            ],
             "fouls": [[{"time": 1797529987783, "isValid": true}], []],
             "readyStates": [true, true],
             "baskets": ["magenta", "blue"],
-            "hasEnded": false,
+            "hasEnded": true,
             "isConfirmed": false,
             "confirmTime": null,
-            "duration": 34914,
+            "duration": 60052,
             "timeLimit": 60000,
             "winnerIndex": -1,
             "runs": [
               {"startTime": 1797529948017, "endTime": 1797529982929},
-              {"startTime": 1797530005097, "endTime": null}
+              {"startTime": 1797530005097, "endTime": 1797530030237}
             ]
           }
         ],
@@ -384,19 +390,25 @@
         "runs": [{"startTime": 1797529774056, "endTime": 1797529834066}]
       },
       {
-        "scores": [[], [{"time": 1797529963219, "isValid": true}]],
+        "scores": [
+          [],
+          [
+            {"time": 1797529963219, "isValid": true},
+            {"time": 1797530022425, "isValid": true}
+          ]
+        ],
         "fouls": [[{"time": 1797529987783, "isValid": true}], []],
         "readyStates": [true, true],
         "baskets": ["magenta", "blue"],
-        "hasEnded": false,
+        "hasEnded": true,
         "isConfirmed": false,
         "confirmTime": null,
-        "duration": 34914,
+        "duration": 60052,
         "timeLimit": 60000,
         "winnerIndex": -1,
         "runs": [
           {"startTime": 1797529948017, "endTime": 1797529982929},
-          {"startTime": 1797530005097, "endTime": null}
+          {"startTime": 1797530005097, "endTime": 1797530030237}
         ]
       }
     ],
